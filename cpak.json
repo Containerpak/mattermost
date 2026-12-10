@@ -4,7 +4,7 @@
   "name": "Mattermost",
   "description": "Chat and collaborate with Mattermost teams.",
   "version": "6.3.0",
-  "image": "ghcr.io/containerpak/mattermost@sha256:5bed69a147b113c686a4aec68d3cc00b833dff23f07e2a77e34e1f088700c19b",
+  "image": "ghcr.io/containerpak/mattermost@sha256:5ae0df084504b3afeb2826a95a1be0f0b7f37d07baff27a59ca1f23118c5abea",
   "binaries": [
     "/usr/bin/mattermost-desktop"
   ],
